@@ -36,8 +36,23 @@ Copyright &copy; 2026 StandardLoop
 
 nav = [
   { "Home" = "index.md" },
-  { "Projects" = [
+  { "Programming Projects" = [
     { "C Libraries" = [
+      { "c-template" = [
+        { "Overview" = "projects/c/libraries/c-template/index.md" },
+      ] },
+      { "c-collections" = [
+        { "Overview" = "projects/c/libraries/c-collections/index.md" },
+        { "Docs" = "projects/c/libraries/c-collections/docs.md" },
+      ] },
+      { "c-testing" = [
+        { "Overview" = "projects/c/libraries/c-testing/index.md" },
+        { "Docs" = "projects/c/libraries/c-testing/docs.md" },
+      ] },
+      { "c-logger" = [
+        { "Overview" = "projects/c/libraries/c-logger/index.md" },
+        { "Docs" = "projects/c/libraries/c-logger/docs.md" },
+      ] },
       { "c-json" = [
         { "Overview" = "projects/c/libraries/c-json/index.md" },
         { "Docs" = "projects/c/libraries/c-json/docs.md" },
@@ -45,21 +60,6 @@ nav = [
       { "c-util" = [
         { "Overview" = "projects/c/libraries/c-util/index.md" },
         { "Docs" = "projects/c/libraries/c-util/docs.md" },
-      ] },
-      { "c-logger" = [
-        { "Overview" = "projects/c/libraries/c-logger/index.md" },
-        { "Docs" = "projects/c/libraries/c-logger/docs.md" },
-      ] },
-      { "c-collections" = [
-        { "Overview" = "projects/c/libraries/c-collections/index.md" },
-        { "Docs" = "projects/c/libraries/c-collections/docs.md" },
-      ] },
-      { "c-template" = [
-        { "Overview" = "projects/c/libraries/c-template/index.md" },
-      ] },
-      { "c-testing" = [
-        { "Overview" = "projects/c/libraries/c-testing/index.md" },
-        { "Docs" = "projects/c/libraries/c-testing/docs.md" },
       ] },
       { "c-yaml" = [
         { "Overview" = "projects/c/libraries/c-yaml/index.md" },
@@ -89,7 +89,7 @@ nav = [
       "projects/misc/knowledge-transfer.md",
     ] },
   ] },
-  { "Articles" = [
+  { "Programming Articles" = [
     { "Kind" = [
       "tech-articles/kind/intro-to-kind.md",
       "tech-articles/kind/kind-gateway-api.md",
@@ -108,13 +108,15 @@ nav = [
     ] },
   ] },
   { "Open Source Contributions" = "opensource-contributions/index.md" },
-  # { "Casual" = [
-  #   { "Hiking" = [
-  #     "casual/14ers.md",
-  #     "casual/baiyue.md",
-  #   ] },
-  #   { "Video Games" = "casual/video-games.md" },
-  # ] },
+  { "Personal Tech Setup" = [
+    "tech-setup/gear.md",
+    "tech-setup/developing.md",
+  ] },
+  { "Personal Hiking Achievements" = [
+    "hiking/14ers.md",
+    "hiking/baiyue.md",
+  ] },
+  { "Favorite Video Games" = "games/index.md" },
 ]
 
 # { "Hire Me" = "hire-me.md" },

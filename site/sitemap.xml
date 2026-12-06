@@ -4,6 +4,15 @@
         <loc>https://docs.standardloop.dev/</loc>
       </url>
       <url>
+        <loc>https://docs.standardloop.dev/games/</loc>
+      </url>
+      <url>
+        <loc>https://docs.standardloop.dev/hiking/14ers/</loc>
+      </url>
+      <url>
+        <loc>https://docs.standardloop.dev/hiking/baiyue/</loc>
+      </url>
+      <url>
         <loc>https://docs.standardloop.dev/opensource-contributions/</loc>
       </url>
       <url>
@@ -104,5 +113,11 @@
       </url>
       <url>
         <loc>https://docs.standardloop.dev/tech-articles/taskfile/rancher/</loc>
+      </url>
+      <url>
+        <loc>https://docs.standardloop.dev/tech-setup/developing/</loc>
+      </url>
+      <url>
+        <loc>https://docs.standardloop.dev/tech-setup/gear/</loc>
       </url>
 </urlset>
