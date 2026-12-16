@@ -108,15 +108,15 @@ nav = [
     ] },
   ] },
   { "Open Source Contributions" = "opensource-contributions/index.md" },
-  { "Personal Tech Setup" = [
-    "tech-setup/gear.md",
-    "tech-setup/developing.md",
-  ] },
-  { "Personal Hiking Achievements" = [
-    "hiking/14ers.md",
-    "hiking/baiyue.md",
-  ] },
-  { "Favorite Video Games" = "games/index.md" },
+  # { "Personal Tech Setup" = [
+  #   "tech-setup/gear.md",
+  #   "tech-setup/developing.md",
+  # ] },
+  # { "Personal Hiking Achievements" = [
+  #   "hiking/14ers.md",
+  #   "hiking/baiyue.md",
+  # ] },
+  # { "Favorite Video Games" = "games/index.md" },
 ]
 
 # { "Hire Me" = "hire-me.md" },
@@ -398,6 +398,10 @@ link = "https://medium.com/@standardloop"
 # [[project.extra.social]]
 # icon = "fontawesome/brands/youtube"
 # link = "https://www.youtube.com/@StandardLoop"
+
+[[project.extra.social]]
+icon = "fontawesome/brands/linkedin"
+link = "https://www.linkedin.com/in/standardloop/"
 
 [[project.extra.social]]
 icon = "fontawesome/brands/dev"
