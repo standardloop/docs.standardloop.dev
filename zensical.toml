@@ -69,9 +69,12 @@ nav = [
         { "Overview" = "projects/c/libraries/c-dynstring/index.md" },
         { "Docs" = "projects/c/libraries/c-dynstring/docs.md" },
       ] },
+      { "c-http" = [
+        { "Overview" = "projects/c/libraries/c-http/index.md" },
+        { "Docs" = "projects/c/libraries/c-http/docs.md" },
+      ] },
     ] },
     { "C Projects" = [
-      "projects/c/projects/cerver.md",
       "projects/c/projects/seashell.md",
       "projects/c/projects/do.md",
     ] },
